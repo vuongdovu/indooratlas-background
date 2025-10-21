@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android", "web"],
+  "apple": {
+    "modules": ["IndooratlasBackgroundModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.indooratlasbackground.IndooratlasBackgroundModule"]
+  }
+}
